@@ -1,12 +1,14 @@
 ﻿# Mongoose Notes
 
+![mongoose notes overview](screenshot.png)
+
 A beginner-friendly, hands-on course for learning Mongoose with Node.js and MongoDB. It starts with the schema/model/document basics and progresses through queries, validation, relationships, middleware, performance, transactions, security, deployment, and a complete API capstone.
 
-Every chapter contains explanations, runnable or adaptable examples, exercises with answers, and a challenge with a solution. Examples use modern Mongoose APIs; always check the documentation matching the version installed in your project.
+Every lesson contains explanations, runnable or adaptable examples, exercises with answers, and a challenge with a solution. Examples use modern Mongoose APIs; always check the documentation matching the version installed in your project.
 
 ## Who this course is for
 
-This course is for learners who know basic JavaScript and want to use MongoDB from Node.js. Prior database experience is helpful but not required. The first chapters introduce core database vocabulary and setup.
+This course is for learners who know basic JavaScript and want to use MongoDB from Node.js. Prior database experience is helpful but not required. The first lessons introduce core database vocabulary and setup.
 
 ## Before you begin
 
@@ -17,59 +19,59 @@ This course is for learners who know basic JavaScript and want to use MongoDB fr
 
 ## How to study
 
-1. Start with Chapter 001 and work through the chapters in order.
+1. Start with Lesson 001 and work through the lessons in order.
 2. Type the examples into a small project instead of only reading them.
 3. Attempt each exercise before checking its answer, then complete the challenge.
 4. Use a separate development/test database; do not run practice cleanup against production.
 5. Add runtime validation and authorization to application inputs. Mongoose schemas do not replace either.
 6. Check the official docs for the exact Mongoose and MongoDB versions you use.
 
-## Chapters
+## Lessons
 
-- [Chapter 001: Chapter 001: Mongoose and MongoDB Basics](notes/001-mongoose-and-mongodb-basics.md)
-- [Chapter 002: Chapter 002: Installation and Project Setup](notes/002-installation-and-project-setup.md)
-- [Chapter 003: Chapter 003: Connect to MongoDB](notes/003-connect-to-mongodb.md)
-- [Chapter 004: Chapter 004: Schemas and Schema Types](notes/004-schemas-and-schema-types.md)
-- [Chapter 005: Chapter 005: Models and Collections](notes/005-models-and-collections.md)
-- [Chapter 006: Chapter 006: Create, Read, Update, and Delete](notes/006-create-read-update-delete.md)
-- [Chapter 007: Chapter 007: Querying and Filters](notes/007-querying-and-filters.md)
-- [Chapter 008: Chapter 008: Query Options, Sorting, and Pagination](notes/008-query-options-sorting-and-pagination.md)
-- [Chapter 009: Chapter 009: Validation and Custom Validators](notes/009-validation-and-custom-validators.md)
-- [Chapter 010: Chapter 010: Defaults and Schema Options](notes/010-defaults-and-schema-options.md)
-- [Chapter 011: Chapter 011: Subdocuments and Nested Data](notes/011-subdocuments-and-nested-data.md)
-- [Chapter 012: Chapter 012: Arrays, Maps, and Mixed Types](notes/012-arrays-maps-and-mixed-types.md)
-- [Chapter 013: Chapter 013: References and Populate](notes/013-references-and-populate.md)
-- [Chapter 014: Chapter 014: Virtuals and Derived Values](notes/014-virtuals-and-derived-values.md)
-- [Chapter 015: Chapter 015: Middleware and Hooks](notes/015-middleware-hooks.md)
-- [Chapter 016: Chapter 016: Instance and Static Methods](notes/016-instance-and-static-methods.md)
-- [Chapter 017: Chapter 017: Indexes and Unique Constraints](notes/017-indexes-and-unique-constraints.md)
-- [Chapter 018: Chapter 018: Aggregation Pipelines](notes/018-aggregation-pipelines.md)
-- [Chapter 019: Chapter 019: Lean Queries and Performance](notes/019-lean-queries-and-performance.md)
-- [Chapter 020: Chapter 020: Transactions and Sessions](notes/020-transactions-and-sessions.md)
-- [Chapter 021: Chapter 021: Errors and Duplicate Key Handling](notes/021-errors-and-duplicate-key-handling.md)
-- [Chapter 022: Chapter 022: Timestamps, Versioning, and Concurrency](notes/022-timestamps-versioning-and-concurrency.md)
-- [Chapter 023: Chapter 023: Discriminators and Model Inheritance](notes/023-discriminators-and-model-inheritance.md)
-- [Chapter 024: Chapter 024: Plugins and Reusable Schema Logic](notes/024-plugins-and-reusable-schema-logic.md)
-- [Chapter 025: Chapter 025: Express API Integration](notes/025-express-api-integration.md)
-- [Chapter 026: Chapter 026: TypeScript with Mongoose](notes/026-typescript-with-mongoose.md)
-- [Chapter 027: Chapter 027: Testing Mongoose Applications](notes/027-testing-mongoose-applications.md)
-- [Chapter 028: Chapter 028: Security and Safe Data Handling](notes/028-security-and-safe-data-handling.md)
-- [Chapter 029: Chapter 029: Connection Pooling and Reliability](notes/029-connection-pooling-and-reliability.md)
-- [Chapter 030: Chapter 030: Data Modeling and Schema Design](notes/030-data-modeling-and-schema-design.md)
-- [Chapter 031: Chapter 031: Migrations and Data Changes](notes/031-migrations-and-data-changes.md)
-- [Chapter 032: Chapter 032: Debugging and Observability](notes/032-debugging-and-observability.md)
-- [Chapter 033: Chapter 033: Deployment and Environment Configuration](notes/033-deployment-and-environment-configuration.md)
-- [Chapter 034: Chapter 034: Capstone Project — Build a Notes API](notes/034-capstone-project.md)
-- [Chapter 035: Chapter 035: Glossary and Further Learning](notes/035-glossary-and-further-learning.md)
+- [Lesson 001: Lesson 001: Mongoose and MongoDB Basics](lessons/001-mongoose-and-mongodb-basics.md)
+- [Lesson 002: Lesson 002: Installation and Project Setup](lessons/002-installation-and-project-setup.md)
+- [Lesson 003: Lesson 003: Connect to MongoDB](lessons/003-connect-to-mongodb.md)
+- [Lesson 004: Lesson 004: Schemas and Schema Types](lessons/004-schemas-and-schema-types.md)
+- [Lesson 005: Lesson 005: Models and Collections](lessons/005-models-and-collections.md)
+- [Lesson 006: Lesson 006: Create, Read, Update, and Delete](lessons/006-create-read-update-delete.md)
+- [Lesson 007: Lesson 007: Querying and Filters](lessons/007-querying-and-filters.md)
+- [Lesson 008: Lesson 008: Query Options, Sorting, and Pagination](lessons/008-query-options-sorting-and-pagination.md)
+- [Lesson 009: Lesson 009: Validation and Custom Validators](lessons/009-validation-and-custom-validators.md)
+- [Lesson 010: Lesson 010: Defaults and Schema Options](lessons/010-defaults-and-schema-options.md)
+- [Lesson 011: Lesson 011: Subdocuments and Nested Data](lessons/011-subdocuments-and-nested-data.md)
+- [Lesson 012: Lesson 012: Arrays, Maps, and Mixed Types](lessons/012-arrays-maps-and-mixed-types.md)
+- [Lesson 013: Lesson 013: References and Populate](lessons/013-references-and-populate.md)
+- [Lesson 014: Lesson 014: Virtuals and Derived Values](lessons/014-virtuals-and-derived-values.md)
+- [Lesson 015: Lesson 015: Middleware and Hooks](lessons/015-middleware-hooks.md)
+- [Lesson 016: Lesson 016: Instance and Static Methods](lessons/016-instance-and-static-methods.md)
+- [Lesson 017: Lesson 017: Indexes and Unique Constraints](lessons/017-indexes-and-unique-constraints.md)
+- [Lesson 018: Lesson 018: Aggregation Pipelines](lessons/018-aggregation-pipelines.md)
+- [Lesson 019: Lesson 019: Lean Queries and Performance](lessons/019-lean-queries-and-performance.md)
+- [Lesson 020: Lesson 020: Transactions and Sessions](lessons/020-transactions-and-sessions.md)
+- [Lesson 021: Lesson 021: Errors and Duplicate Key Handling](lessons/021-errors-and-duplicate-key-handling.md)
+- [Lesson 022: Lesson 022: Timestamps, Versioning, and Concurrency](lessons/022-timestamps-versioning-and-concurrency.md)
+- [Lesson 023: Lesson 023: Discriminators and Model Inheritance](lessons/023-discriminators-and-model-inheritance.md)
+- [Lesson 024: Lesson 024: Plugins and Reusable Schema Logic](lessons/024-plugins-and-reusable-schema-logic.md)
+- [Lesson 025: Lesson 025: Express API Integration](lessons/025-express-api-integration.md)
+- [Lesson 026: Lesson 026: TypeScript with Mongoose](lessons/026-typescript-with-mongoose.md)
+- [Lesson 027: Lesson 027: Testing Mongoose Applications](lessons/027-testing-mongoose-applications.md)
+- [Lesson 028: Lesson 028: Security and Safe Data Handling](lessons/028-security-and-safe-data-handling.md)
+- [Lesson 029: Lesson 029: Connection Pooling and Reliability](lessons/029-connection-pooling-and-reliability.md)
+- [Lesson 030: Lesson 030: Data Modeling and Schema Design](lessons/030-data-modeling-and-schema-design.md)
+- [Lesson 031: Lesson 031: Migrations and Data Changes](lessons/031-migrations-and-data-changes.md)
+- [Lesson 032: Lesson 032: Debugging and Observability](lessons/032-debugging-and-observability.md)
+- [Lesson 033: Lesson 033: Deployment and Environment Configuration](lessons/033-deployment-and-environment-configuration.md)
+- [Lesson 034: Lesson 034: Capstone Project — Build a Notes API](lessons/034-capstone-project.md)
+- [Lesson 035: Lesson 035: Glossary and Further Learning](lessons/035-glossary-and-further-learning.md)
 
 ## Course map
 
-- Chapters 001–008: MongoDB/Mongoose foundations, setup, schemas, models, CRUD, queries, and pagination.
-- Chapters 009–016: validation, defaults, nested data, arrays/maps, references, virtuals, middleware, and methods.
-- Chapters 017–024: indexes, aggregation, performance, transactions, errors, concurrency, discriminators, and plugins.
-- Chapters 025–033: Express, TypeScript, testing, security, connection reliability, data modeling, migrations, debugging, and deployment.
-- Chapter 034: build a notes API capstone.
-- Chapter 035: glossary and continued learning.
+- Lessons 001–008: MongoDB/Mongoose foundations, setup, schemas, models, CRUD, queries, and pagination.
+- Lessons 009–016: validation, defaults, nested data, arrays/maps, references, virtuals, middleware, and methods.
+- Lessons 017–024: indexes, aggregation, performance, transactions, errors, concurrency, discriminators, and plugins.
+- Lessons 025–033: Express, TypeScript, testing, security, connection reliability, data modeling, migrations, debugging, and deployment.
+- Lesson 034: build a notes API capstone.
+- Lesson 035: glossary and continued learning.
 
 ## License
 
